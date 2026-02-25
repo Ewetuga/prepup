@@ -1,7 +1,7 @@
 import React, { useState , useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import '../SignIn.css';
-import Quiz from './quiz';
+
 
 const SignIn = () => {
   const navigate = useNavigate();

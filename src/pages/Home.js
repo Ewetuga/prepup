@@ -5,17 +5,12 @@ import '../Home.css';
 
 const Home = () => {
   const navigate = useNavigate();
-  const [selectedSubject, setSelectedSubject] = useState('');
+  
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState('home'); // Track active link
   
-  const subjects = ['Mathematics', 'English'];
+ 
 
-  const handleStartPractice = () => {
-    if (selectedSubject) {
-      navigate(`/practise/${selectedSubject}`);
-    }
-  };
 
   // Scroll to top when component mounts
 useEffect(() => {
@@ -305,72 +300,5 @@ useEffect(() => {
   );
 };
 
-const styles = {
-  container: {
-    minHeight: '100vh',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: '#f5f5f5',
-    padding: '20px'
-  },
-  card: {
-    backgroundColor: 'white',
-    borderRadius: '16px',
-    padding: '40px',
-    boxShadow: '0 10px 25px rgba(0,0,0,0.1)',
-    maxWidth: '500px',
-    width: '100%',
-    textAlign: 'center'
-  },
-  title: {
-    fontSize: '32px',
-    color: '#333',
-    marginBottom: '10px'
-  },
-  subtitle: {
-    fontSize: '16px',
-    color: '#666',
-    marginBottom: '30px'
-  },
-  subjects: {
-    display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
-    gap: '15px',
-    marginBottom: '30px'
-  },
-  subjectButton: {
-    padding: '15px',
-    fontSize: '16px',
-    backgroundColor: '#f8f9fa',
-    border: '2px solid #e9ecef',
-    borderRadius: '10px',
-    cursor: 'pointer',
-    transition: 'all 0.2s',
-    color: '#495057'
-  },
-  selectedSubject: {
-    backgroundColor: '#007bff',
-    borderColor: '#0056b3',
-    color: 'white'
-  },
-  startButton: {
-    padding: '16px 32px',
-    fontSize: '18px',
-    fontWeight: 'bold',
-    backgroundColor: '#1a5a7f',
-    color: 'white',
-    border: 'none',
-    borderRadius: '10px',
-    cursor: 'pointer',
-    transition: 'background-color 0.2s',
-    width: '100%'
-  },
-  disabledButton: {
-    backgroundColor: '#6c757d',
-    cursor: 'not-allowed',
-    opacity: '0.65'
-  }
-};
 
 export default Home;
