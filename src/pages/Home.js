@@ -1,10 +1,9 @@
 import React, { useState , useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Link } from 'react-router-dom';
 import '../Home.css';
 
 const Home = () => {
-  const navigate = useNavigate();
+
   
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState('home'); // Track active link
